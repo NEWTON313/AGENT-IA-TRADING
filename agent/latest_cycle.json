@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-11-28T07:34:37.245176+00:00",
+  "timestamp": "2026-11-29T07:09:16.885932+00:00",
   "assets": {
     "BTC/USD": {
-      "price": 59647.47,
+      "price": 59402.64,
       "ta_signal": "SELL",
-      "sentiment_score": -0.35,
-      "sentiment_reason": "Marché baissier avec capitulation, 'death cross' et chute sous $59K, mais signaux mitigés avec accumulation des baleines et rebond partiel vers $61K",
+      "sentiment_score": 0.0,
+      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWoMXF1hLZReVfQHbnYa'}) — repli neutre.",
       "n_articles": 10,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     },
     "ETH/USD": {
-      "price": 1654.37,
+      "price": 1647.21,
       "ta_signal": "SELL",
-      "sentiment_score": 0.15,
-      "sentiment_reason": "Progrès technique attendu (Glamsterdam/Hoodi en décembre) compensé par des risques réglementaires en Asie et en Europe.",
-      "n_articles": 6,
+      "sentiment_score": 0.0,
+      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWoMgBHfJGVkXQHRfAvr'}) — repli neutre.",
+      "n_articles": 3,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     },
     "SOL/USD": {
-      "price": 71.13,
+      "price": 70.67,
       "ta_signal": "SELL",
       "sentiment_score": 0.0,
       "sentiment_reason": "Aucune actualité récente trouvée pour cet actif.",
@@ -29,11 +29,11 @@
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     },
     "XRP/USD": {
-      "price": 0.9439,
+      "price": 0.9312,
       "ta_signal": "SELL",
-      "sentiment_score": 0.4,
-      "sentiment_reason": "L'expansion des plans de prêt de Ripple vers les 800M$ de stablecoins sur le XRP Ledger suggère une croissance de l'écosystème, perçue positivement.",
-      "n_articles": 1,
+      "sentiment_score": 0.0,
+      "sentiment_reason": "Aucune actualité récente trouvée pour cet actif.",
+      "n_articles": 0,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     }
