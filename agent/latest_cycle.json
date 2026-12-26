@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-25T05:46:00.190384+00:00",
+  "timestamp": "2026-12-26T05:40:15.518273+00:00",
   "assets": {
     "BTC/USD": {
-      "price": 49721.22,
+      "price": 48967.64,
       "ta_signal": "SELL",
       "sentiment_score": 0.0,
-      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiMv38XXYKttcnjsuLrjE'}) — repli neutre.",
+      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiPoQRsLSq5qPcheg7ut8'}) — repli neutre.",
       "n_articles": 10,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     },
     "ETH/USD": {
-      "price": 1575.32,
+      "price": 1558.77,
       "ta_signal": "SELL",
       "sentiment_score": 0.0,
-      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiMv3GQ3r9Jggh38jpcfz'}) — repli neutre.",
-      "n_articles": 5,
+      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiPoQaC9dpQ8nKZJYx2sp'}) — repli neutre.",
+      "n_articles": 3,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     },
     "SOL/USD": {
-      "price": 61.69,
+      "price": 59.86,
       "ta_signal": "SELL",
       "sentiment_score": 0.0,
-      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiMv3QB76nJpEwBdwZpzz'}) — repli neutre.",
+      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiPoQiQFvu8JJVU7k78F6'}) — repli neutre.",
       "n_articles": 1,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
     },
     "XRP/USD": {
-      "price": 0.8176,
+      "price": 0.8018,
       "ta_signal": "SELL",
       "sentiment_score": 0.0,
-      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiMv3YB5VjCwDoFXLXcad'}) — repli neutre.",
+      "sentiment_reason": "Erreur API Claude (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiPoQroXScYXFKhpammsb'}) — repli neutre.",
       "n_articles": 1,
       "action": "SELL",
       "reason": "Signal baissier (Supertrend ou tendance weekly retournés) — sortie de position."
